@@ -588,14 +588,6 @@
   ],
   "animations": [
     {
-      "path": "Imgs/animations/doppler_sign_demo_en.gif",
-      "language": "English",
-      "sha256": "844fbcda2783b2dc96835ca3600aeba50523d0eb460164c981317103d14a94ab",
-      "frames": 241,
-      "duration_ms": 12050,
-      "description": "Illustrative signed Doppler curve synchronized with video; not a measured case1/case2 spectrogram."
-    },
-    {
       "path": "Imgs/animations/case1_trajectory_reconstruction_en.gif",
       "language": "English",
       "sha256": "087546bf309d9c1d90ef8f8ab3c7037cdd2e4ea0aae38c5b196e8ec9bc37c434",

@@ -4,24 +4,6 @@ Experimental data for **Doppler-based Drone Trajectory Reconstruction via Bistat
 
 The dataset contains **case1** and **case2**, each recorded with three bistatic Wi-Fi sensing links. It includes reference/surveillance IQ, RTK ground truth, trajectory reconstruction results, and figures.
 
-## Animations
-
-### Doppler sign and drone motion
-
-<p align="center">
-  <img src="Imgs/animations/doppler_sign_demo_en.gif" width="390" alt="Drone motion and an illustrative signed Doppler curve">
-</p>
-
-The video illustrates motion away from and toward the receiver, with an illustrative Doppler inset. The inset is generated for explaining the Doppler sign; it is not a measured spectrogram from case1 or case2.
-
-### From multi-link Doppler to the reconstructed trajectory
-
-<p align="center">
-  <img src="Imgs/animations/case1_trajectory_reconstruction_en.gif" width="100%" alt="Case 1: initial-state search, EKF filtering, RTS smoothing, and control-point refinement">
-</p>
-
-The case1 animation presents initial-state search, EKF filtering, RTS smoothing, and control-point refinement alongside the three Doppler maps. The saved trajectories and final control points are retained. Candidate motion and intermediate control-point transitions illustrate the stages rather than reproduce solver iteration logs.
-
 ## Experimental setup
 
 Three commercial Wi-Fi routers serve as illuminators, and three USRP X310 receivers collect reference and surveillance signals through separate directional antennas. The target is a DJI M400 drone; onboard RTK positioning provides ground truth.
@@ -43,6 +25,14 @@ The link frequencies are 2.412 GHz, 2.437 GHz, and 2.462 GHz. The released IQ sa
 
 **EKF** and **EKF+RTS** denote the two baselines. **JointOpt** denotes the final trajectory after reliability-weighted control-point refinement. RTK positions provide ground truth for evaluation and visualization.
 
+### From multi-link Doppler to the reconstructed trajectory
+
+<p align="center">
+  <img src="Imgs/animations/case1_trajectory_reconstruction_en.gif" width="100%" alt="Case 1: initial-state search, EKF filtering, RTS smoothing, and control-point refinement">
+</p>
+
+The case1 animation presents initial-state search, EKF filtering, RTS smoothing, and control-point refinement alongside the three Doppler maps. The saved trajectories and final control points are retained. Candidate motion and intermediate control-point transitions illustrate the stages rather than reproduce solver iteration logs.
+
 ## Dataset structure
 
 ```text
@@ -55,7 +45,7 @@ data/
   manifest.json           format, geometry, and checksums
 results/                  case1.csv, case2.csv
 Imgs/
-  animations/             two English-language GIFs
+  animations/             English trajectory-reconstruction GIF
   raw_doppler/            case1/case2, links 1-3
   recovered_doppler/      case1/case2, links 1-3
   case1_trajectory.png, case2_trajectory.png
