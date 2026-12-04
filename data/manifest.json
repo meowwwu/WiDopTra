@@ -219,9 +219,9 @@
     },
     {
       "path": "Imgs/case1_cdf.png",
-      "manuscript_reference": "uav6_20_40_cdf.png",
-      "source": "paper/figures/uav6_20_40_cdf.png",
-      "sha256": "4008e92c8fa99c3ac30d6ff5773d2368100bd07cca612776fbf77241f16353fe"
+      "manuscript_reference": "case1_cdf.png",
+      "source": "paper/figures/case1_cdf.png",
+      "sha256": "fb385d757b3e21acd5849126dd20133f9b25e256133d3df3145c829ce6c6f581"
     },
     {
       "path": "Imgs/case1_trajectory.png",
@@ -232,9 +232,9 @@
     },
     {
       "path": "Imgs/case2_cdf.png",
-      "manuscript_reference": "uav7_35_55_cdf.png",
-      "source": "paper/figures/uav7_35_55_cdf.png",
-      "sha256": "108a63308a0f4d5cba5194a9344c197c57aba0f38396afee6477c2167a4630f0"
+      "manuscript_reference": "case2_cdf.png",
+      "source": "paper/figures/case2_cdf.png",
+      "sha256": "afceda7d4b8314c68b001dadd049c6066ae80eb91ca37b712bf70b73f23c9588"
     },
     {
       "path": "Imgs/case2_trajectory.png",
@@ -584,6 +584,24 @@
       "manuscript_reference": "system_model1.png",
       "source": "paper/figures/system_model1.png",
       "sha256": "37edfb366d6ca22a6286c6400491af99eb564af8d44499e6a57ebca9244b9773"
+    }
+  ],
+  "animations": [
+    {
+      "path": "Imgs/animations/doppler_sign_demo_en.gif",
+      "language": "English",
+      "sha256": "844fbcda2783b2dc96835ca3600aeba50523d0eb460164c981317103d14a94ab",
+      "frames": 241,
+      "duration_ms": 12050,
+      "description": "Illustrative signed Doppler curve synchronized with video; not a measured case1/case2 spectrogram."
+    },
+    {
+      "path": "Imgs/animations/case1_trajectory_reconstruction_en.gif",
+      "language": "English",
+      "sha256": "087546bf309d9c1d90ef8f8ab3c7037cdd2e4ea0aae38c5b196e8ec9bc37c434",
+      "frames": 311,
+      "duration_ms": 29500,
+      "description": "Saved case1 endpoints and trajectories; candidate motion and control-point transitions illustrate stages, not solver iteration history."
     }
   ]
 }
