@@ -1,0 +1,589 @@
+{
+  "name": "WiDopTra",
+  "scope": "Only manuscript case1 and case2: complex IQ, RTK ground truth, final trajectory result CSVs, manuscript setup/trajectory/CDF figures, and all three links' raw and recovered Doppler plots.",
+  "manuscript": "paper/save.tex",
+  "iq": {
+    "sample_rate_hz": 1000000,
+    "dtype": "<c8",
+    "layout": "reference channel followed by surveillance channel; not sample-interleaved",
+    "complex_sample": "little-endian float32 I followed by little-endian float32 Q",
+    "samples_per_channel": 20400000,
+    "duration_s": 20.4,
+    "bytes_per_file": 326400000,
+    "provenance": "Measured IQ after anti-alias filtering and decimation from 10 MS/s to 1 MS/s; before channel alignment, clutter cancellation, CAF, CFAR, DP, and trajectory estimation.",
+    "window_timestamp_convention": "window start, as implemented by the acquisition front end",
+    "processing_window_duration_s": 0.4,
+    "processing_hop_s": 0.04,
+    "last_window_start_relative_s": 20.0,
+    "extra_tail_s": 0.4
+  },
+  "geometry": {
+    "coordinate_frame": "experiment local Cartesian frame, meters; same frame as ground truth",
+    "link_order": [
+      "sur1",
+      "sur2",
+      "sur3"
+    ],
+    "carrier_frequency_hz": [
+      2412000000,
+      2437000000,
+      2462000000
+    ],
+    "tx_pos_m": [
+      [
+        3.224,
+        -6.426,
+        1.6
+      ],
+      [
+        3.299,
+        7.202,
+        1.6
+      ],
+      [
+        -8.615,
+        5.101,
+        1.6
+      ]
+    ],
+    "rx_pos_m": [
+      [
+        1.593,
+        -4.558,
+        1.6
+      ],
+      [
+        0.889,
+        6.308,
+        1.6
+      ],
+      [
+        -7.595,
+        3.619,
+        1.6
+      ]
+    ]
+  },
+  "cases": {
+    "case1": {
+      "manuscript_case": "Case 1",
+      "source_recording": "uav6",
+      "evaluation_interval_source_s": [
+        20,
+        40
+      ],
+      "iq_interval_source_s": [
+        20,
+        40.4
+      ],
+      "iq_interval_end_exclusive": true,
+      "relative_time_origin_source_s": 20,
+      "ground_truth": {
+        "path": "data/ground_truth/case1.csv",
+        "columns": [
+          "time_s",
+          "x_m",
+          "y_m",
+          "z_m"
+        ],
+        "samples": 501,
+        "sha256": "3710f51ec901ad1e9de8e51c6bbdf19e33eda059c8677e6f2fc9e5c5c388e109"
+      },
+      "iq_files": [
+        {
+          "path": "data/iq/sur1/case1.dat",
+          "source": "lxe_0407/artifacts/downsample/0329_10M_to_1M/Sur1/uav6/uav6_fs1M.dat",
+          "source_samples_per_channel": 59999988,
+          "source_start_sample_zero_based": 20000000,
+          "alignment_shift_samples_in_original_frontend": 0,
+          "sha256": "386c49c388379d6d3bd29912241a4c3993fd96487350eea53d3da1600b10bc62"
+        },
+        {
+          "path": "data/iq/sur2/case1.dat",
+          "source": "lxe_0407/artifacts/downsample/0329_10M_to_1M/Sur2/uav6/uav6_fs1M.dat",
+          "source_samples_per_channel": 59999988,
+          "source_start_sample_zero_based": 20000000,
+          "alignment_shift_samples_in_original_frontend": 0,
+          "sha256": "3edcbe8dbf4cca1ab5de09b3fc86a86d19426ad468d38d14b5c3716dfea20864"
+        },
+        {
+          "path": "data/iq/sur3/case1.dat",
+          "source": "lxe_0407/artifacts/downsample/0329_10M_to_1M/Sur3/uav6/uav6_fs1M.dat",
+          "source_samples_per_channel": 59999988,
+          "source_start_sample_zero_based": 20000000,
+          "alignment_shift_samples_in_original_frontend": 0,
+          "sha256": "e800b556329f9b8c8a613974d945eb45bc017f2e4d29f26e9a6e02239ae75465"
+        }
+      ],
+      "results": {
+        "path": "results/case1.csv",
+        "samples": 501,
+        "columns": [
+          "time_s",
+          "rtk_x_m",
+          "rtk_y_m",
+          "rtk_z_m",
+          "ekf_x_m",
+          "ekf_y_m",
+          "ekf_error_m",
+          "ekf_rts_x_m",
+          "ekf_rts_y_m",
+          "ekf_rts_error_m",
+          "jointopt_x_m",
+          "jointopt_y_m",
+          "jointopt_z_m",
+          "jointopt_error_m"
+        ],
+        "sha256": "6b0a010436dbce13e63ba1b9eba07be8305746209b8da82823f22805b929d99f"
+      }
+    },
+    "case2": {
+      "manuscript_case": "Case 2",
+      "source_recording": "uav7",
+      "evaluation_interval_source_s": [
+        35,
+        55
+      ],
+      "iq_interval_source_s": [
+        35,
+        55.4
+      ],
+      "iq_interval_end_exclusive": true,
+      "relative_time_origin_source_s": 35,
+      "ground_truth": {
+        "path": "data/ground_truth/case2.csv",
+        "columns": [
+          "time_s",
+          "x_m",
+          "y_m",
+          "z_m"
+        ],
+        "samples": 501,
+        "sha256": "3e769e7e53ec017980651a5ce1e561f8fdcbbb9a01731c06fdf4849b58fc97bd"
+      },
+      "iq_files": [
+        {
+          "path": "data/iq/sur1/case2.dat",
+          "source": "lxe_0407/artifacts/downsample/0329_10M_to_1M/Sur1/uav7/uav7_fs1M.dat",
+          "source_samples_per_channel": 59999988,
+          "source_start_sample_zero_based": 35000000,
+          "alignment_shift_samples_in_original_frontend": 0,
+          "sha256": "a3b1388a63ea27600b91ec759fb2c73c743ce64182ffcc8dcde0fa3214228877"
+        },
+        {
+          "path": "data/iq/sur2/case2.dat",
+          "source": "lxe_0407/artifacts/downsample/0329_10M_to_1M/Sur2/uav7/uav7_fs1M.dat",
+          "source_samples_per_channel": 59999988,
+          "source_start_sample_zero_based": 35000000,
+          "alignment_shift_samples_in_original_frontend": 0,
+          "sha256": "9967f9dfdc0a9d72e5df639626fd4850999ae9ca542ed7ec415abeba67c14450"
+        },
+        {
+          "path": "data/iq/sur3/case2.dat",
+          "source": "lxe_0407/artifacts/downsample/0329_10M_to_1M/Sur3/uav7/uav7_fs1M.dat",
+          "source_samples_per_channel": 59999988,
+          "source_start_sample_zero_based": 35000000,
+          "alignment_shift_samples_in_original_frontend": 0,
+          "sha256": "6c06c44ec4e9fd8e552d2adc90e6c867e5aa8b5784f72be163d33786af06f480"
+        }
+      ],
+      "results": {
+        "path": "results/case2.csv",
+        "samples": 501,
+        "columns": [
+          "time_s",
+          "rtk_x_m",
+          "rtk_y_m",
+          "rtk_z_m",
+          "ekf_x_m",
+          "ekf_y_m",
+          "ekf_error_m",
+          "ekf_rts_x_m",
+          "ekf_rts_y_m",
+          "ekf_rts_error_m",
+          "jointopt_x_m",
+          "jointopt_y_m",
+          "jointopt_z_m",
+          "jointopt_error_m"
+        ],
+        "sha256": "349cf5611c353da5b84802939e8ac12e5e43e000675585977088fe580a883563"
+      }
+    }
+  },
+  "figures": [
+    {
+      "path": "Imgs/EXPERIMENTS.png",
+      "manuscript_reference": "EXPERIMENTS.png",
+      "source": "paper/figures/EXPERIMENTS.png",
+      "sha256": "1c2fef7843d23943008c9c75c4cd0c6ddaa8ff266c00864a9dc1dc41ae4fc5aa"
+    },
+    {
+      "path": "Imgs/case1_cdf.png",
+      "manuscript_reference": "uav6_20_40_cdf.png",
+      "source": "paper/figures/uav6_20_40_cdf.png",
+      "sha256": "4008e92c8fa99c3ac30d6ff5773d2368100bd07cca612776fbf77241f16353fe"
+    },
+    {
+      "path": "Imgs/case1_trajectory.png",
+      "manuscript_reference": "uav6_20_40.png",
+      "source": "paper/figures/case1.png",
+      "sha256": "70fdb37df886dd673bd6887568b2bfdf52d4462dc7c785b0ffa27454474478d0",
+      "note": "The referenced filename is absent; copied the corresponding trajectory figure used in paper/WiFi_passive.tex."
+    },
+    {
+      "path": "Imgs/case2_cdf.png",
+      "manuscript_reference": "uav7_35_55_cdf.png",
+      "source": "paper/figures/uav7_35_55_cdf.png",
+      "sha256": "108a63308a0f4d5cba5194a9344c197c57aba0f38396afee6477c2167a4630f0"
+    },
+    {
+      "path": "Imgs/case2_trajectory.png",
+      "manuscript_reference": "uav7_35_55.png",
+      "source": "paper/figures/case2.png",
+      "sha256": "3c8f390de667980ca68389dc5014ddb5366d986c1e23c0da241ad264d98ba287",
+      "note": "The referenced filename is absent; copied the corresponding trajectory figure used in paper/WiFi_passive.tex."
+    },
+    {
+      "path": "Imgs/raw_doppler/case1_link1_raw_doppler.png",
+      "case": "case1",
+      "link": "sur1",
+      "kind": "raw_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur1/uav6_fs1M.mat",
+      "map_field": "raw_db_map_v5",
+      "source_interval_s": [
+        20,
+        40
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        6,
+        20
+      ],
+      "rendered_title": "Case 1 - Link 1",
+      "legend_labels": [
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur1/uav6_true_dop.mat",
+      "sha256": "44ae1569c56927b30866a18c4dce226c6df9aecb53ea3bbfd6be7a8f772d32f1"
+    },
+    {
+      "path": "Imgs/raw_doppler/case1_link2_raw_doppler.png",
+      "case": "case1",
+      "link": "sur2",
+      "kind": "raw_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur2/uav6_fs1M.mat",
+      "map_field": "raw_db_map_v5",
+      "source_interval_s": [
+        20,
+        40
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        6,
+        20
+      ],
+      "rendered_title": "Case 1 - Link 2",
+      "legend_labels": [
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur2/uav6_true_dop.mat",
+      "sha256": "ef2cbcef83b58a20f0c14b4ba5008e88d80b16e69365b7e9e1057800e6f7bd7e"
+    },
+    {
+      "path": "Imgs/raw_doppler/case1_link3_raw_doppler.png",
+      "case": "case1",
+      "link": "sur3",
+      "kind": "raw_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur3/uav6_fs1M.mat",
+      "map_field": "raw_db_map_v5",
+      "source_interval_s": [
+        20,
+        40
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        6,
+        20
+      ],
+      "rendered_title": "Case 1 - Link 3",
+      "legend_labels": [
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur3/uav6_true_dop.mat",
+      "sha256": "c887349eedfc97185018b7f28910b4b5c5b95c3df072a747780022e8b2a61638"
+    },
+    {
+      "path": "Imgs/raw_doppler/case2_link1_raw_doppler.png",
+      "case": "case2",
+      "link": "sur1",
+      "kind": "raw_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur1/uav7_fs1M.mat",
+      "map_field": "raw_db_map_v5",
+      "source_interval_s": [
+        35,
+        55
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        6,
+        20
+      ],
+      "rendered_title": "Case 2 - Link 1",
+      "legend_labels": [
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur1/uav7_true_dop.mat",
+      "sha256": "15b973a5e0dc84c8cba6335ba79749b505928ce37230ce879d2005939746edac"
+    },
+    {
+      "path": "Imgs/raw_doppler/case2_link2_raw_doppler.png",
+      "case": "case2",
+      "link": "sur2",
+      "kind": "raw_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur2/uav7_fs1M.mat",
+      "map_field": "raw_db_map_v5",
+      "source_interval_s": [
+        35,
+        55
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        6,
+        20
+      ],
+      "rendered_title": "Case 2 - Link 2",
+      "legend_labels": [
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur2/uav7_true_dop.mat",
+      "sha256": "f1f684dabc3ccff97f5e385115d4750d593e672655b0da96615c8a969a52d966"
+    },
+    {
+      "path": "Imgs/raw_doppler/case2_link3_raw_doppler.png",
+      "case": "case2",
+      "link": "sur3",
+      "kind": "raw_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur3/uav7_fs1M.mat",
+      "map_field": "raw_db_map_v5",
+      "source_interval_s": [
+        35,
+        55
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        6,
+        20
+      ],
+      "rendered_title": "Case 2 - Link 3",
+      "legend_labels": [
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur3/uav7_true_dop.mat",
+      "sha256": "973771a2e6393e9e9ce960d4fb9342505ffacad1c2ee19cb4ad453beae1fbed5"
+    },
+    {
+      "path": "Imgs/recovered_doppler/case1_link1_recovered_doppler.png",
+      "case": "case1",
+      "link": "sur1",
+      "kind": "recovered_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur1/uav6_fs1M.mat",
+      "map_field": "trajectory_display_db_map_v5",
+      "source_interval_s": [
+        20,
+        40
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        -60,
+        20
+      ],
+      "rendered_title": "Case 1 - Link 1",
+      "legend_labels": [
+        "DP ridge",
+        "Retained ridge",
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur1/uav6_true_dop.mat",
+      "sha256": "1cfbb6bac1a7aa1d5e131d3b93122d9b3cc8b779dced18f73b7d70e560484c1d",
+      "rtk_doppler_source": "ture_dop/sur1/uav6_true_dop.mat",
+      "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
+    },
+    {
+      "path": "Imgs/recovered_doppler/case1_link2_recovered_doppler.png",
+      "case": "case1",
+      "link": "sur2",
+      "kind": "recovered_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur2/uav6_fs1M.mat",
+      "map_field": "trajectory_display_db_map_v5",
+      "source_interval_s": [
+        20,
+        40
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        -60,
+        20
+      ],
+      "rendered_title": "Case 1 - Link 2",
+      "legend_labels": [
+        "DP ridge",
+        "Retained ridge",
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur2/uav6_true_dop.mat",
+      "sha256": "e244192e7cb70a79a158a3628bca3514782c9b406800237c3a3e74b996a406dd",
+      "rtk_doppler_source": "ture_dop/sur2/uav6_true_dop.mat",
+      "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
+    },
+    {
+      "path": "Imgs/recovered_doppler/case1_link3_recovered_doppler.png",
+      "case": "case1",
+      "link": "sur3",
+      "kind": "recovered_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur3/uav6_fs1M.mat",
+      "map_field": "trajectory_display_db_map_v5",
+      "source_interval_s": [
+        20,
+        40
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        -60,
+        20
+      ],
+      "rendered_title": "Case 1 - Link 3",
+      "legend_labels": [
+        "DP ridge",
+        "Retained ridge",
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur3/uav6_true_dop.mat",
+      "sha256": "564a6219740229b2a217c92c968a1254592964abf29002cfc43fef4bf3dd8b8f",
+      "rtk_doppler_source": "ture_dop/sur3/uav6_true_dop.mat",
+      "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
+    },
+    {
+      "path": "Imgs/recovered_doppler/case2_link1_recovered_doppler.png",
+      "case": "case2",
+      "link": "sur1",
+      "kind": "recovered_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur1/uav7_fs1M.mat",
+      "map_field": "trajectory_display_db_map_v5",
+      "source_interval_s": [
+        35,
+        55
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        -60,
+        20
+      ],
+      "rendered_title": "Case 2 - Link 1",
+      "legend_labels": [
+        "DP ridge",
+        "Retained ridge",
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur1/uav7_true_dop.mat",
+      "sha256": "83e81d256d9ed270556eff6a14bc0a0b5a6211ffccb6e57050102fab8c0ffa41",
+      "rtk_doppler_source": "ture_dop/sur1/uav7_true_dop.mat",
+      "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
+    },
+    {
+      "path": "Imgs/recovered_doppler/case2_link2_recovered_doppler.png",
+      "case": "case2",
+      "link": "sur2",
+      "kind": "recovered_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur2/uav7_fs1M.mat",
+      "map_field": "trajectory_display_db_map_v5",
+      "source_interval_s": [
+        35,
+        55
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        -60,
+        20
+      ],
+      "rendered_title": "Case 2 - Link 2",
+      "legend_labels": [
+        "DP ridge",
+        "Retained ridge",
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur2/uav7_true_dop.mat",
+      "sha256": "284f15c216e330a96eb9dad3fb829666bfee408de82f69f3196f68e1afb4047a",
+      "rtk_doppler_source": "ture_dop/sur2/uav7_true_dop.mat",
+      "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
+    },
+    {
+      "path": "Imgs/recovered_doppler/case2_link3_recovered_doppler.png",
+      "case": "case2",
+      "link": "sur3",
+      "kind": "recovered_doppler",
+      "source": "screening_ablation_output/no_response_ranking/processed_mat/sur3/uav7_fs1M.mat",
+      "map_field": "trajectory_display_db_map_v5",
+      "source_interval_s": [
+        35,
+        55
+      ],
+      "display_time_interval_s": [
+        0,
+        20
+      ],
+      "display_limits_db": [
+        -60,
+        20
+      ],
+      "rendered_title": "Case 2 - Link 3",
+      "legend_labels": [
+        "DP ridge",
+        "Retained ridge",
+        "Ground truth"
+      ],
+      "ground_truth_doppler_source": "ture_dop/sur3/uav7_true_dop.mat",
+      "sha256": "85a7a41d03377637613d9d1c69d98995e100cf7dc699f4f81cab02eff0da6d4a",
+      "rtk_doppler_source": "ture_dop/sur3/uav7_true_dop.mat",
+      "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
+    },
+    {
+      "path": "Imgs/system_model1.png",
+      "manuscript_reference": "system_model1.png",
+      "source": "paper/figures/system_model1.png",
+      "sha256": "37edfb366d6ca22a6286c6400491af99eb564af8d44499e6a57ebca9244b9773"
+    }
+  ]
+}
