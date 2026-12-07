@@ -1,5 +1,5 @@
 {
-  "name": "WiDopTra",
+  "name": "WiDopTrack",
   "scope": "Only manuscript case1 and case2: complex IQ, RTK ground truth, final trajectory result CSVs, manuscript setup/trajectory/CDF figures, and all three links' raw and recovered Doppler plots.",
   "manuscript": "paper/save.tex",
   "iq": {

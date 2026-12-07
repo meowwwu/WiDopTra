@@ -1,4 +1,4 @@
-# WiDopTra
+# WiDopTrack
 
 Experimental data for **Doppler-based Drone Trajectory Reconstruction via Bistatic Wi-Fi Sensing**.
 
@@ -148,7 +148,7 @@ The IQ files are stored using Git LFS. Install Git LFS, then run:
 
 ```bash
 git lfs install
-git clone https://github.com/meowwwu/WiDopTra.git
-cd WiDopTra
+git clone https://github.com/meowwwu/WiDopTrack.git
+cd WiDopTrack
 git lfs pull
 ```
