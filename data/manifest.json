@@ -415,8 +415,8 @@
         20
       ],
       "display_limits_db": [
-        -60,
-        20
+        -12.641068458557129,
+        12.822011947631836
       ],
       "rendered_title": "Case 1 - Link 1",
       "legend_labels": [
@@ -425,8 +425,9 @@
         "Ground truth"
       ],
       "ground_truth_doppler_source": "ture_dop/sur1/uav6_true_dop.mat",
-      "sha256": "1cfbb6bac1a7aa1d5e131d3b93122d9b3cc8b779dced18f73b7d70e560484c1d",
+      "sha256": "9e16446a87b0b21736a310d5d941d2d9102210c3b9a7f507f94769096516ba5c",
       "rtk_doppler_source": "ture_dop/sur1/uav6_true_dop.mat",
+      "display_scaling": "Per link: P95 minus 6 dB to P99.7 of the saved display map on the case interval; same rule as the animation. Values outside this color range saturate; the underlying map and ridge arrays are unchanged.",
       "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
     },
     {
@@ -445,8 +446,8 @@
         20
       ],
       "display_limits_db": [
-        -60,
-        20
+        -13.397317886352539,
+        8.166126251220703
       ],
       "rendered_title": "Case 1 - Link 2",
       "legend_labels": [
@@ -455,8 +456,9 @@
         "Ground truth"
       ],
       "ground_truth_doppler_source": "ture_dop/sur2/uav6_true_dop.mat",
-      "sha256": "e244192e7cb70a79a158a3628bca3514782c9b406800237c3a3e74b996a406dd",
+      "sha256": "096092fd62a6ff32d0478ec623fa012b112369821b964fa1f7f631a664a48e9b",
       "rtk_doppler_source": "ture_dop/sur2/uav6_true_dop.mat",
+      "display_scaling": "Per link: P95 minus 6 dB to P99.7 of the saved display map on the case interval; same rule as the animation. Values outside this color range saturate; the underlying map and ridge arrays are unchanged.",
       "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
     },
     {
@@ -475,8 +477,8 @@
         20
       ],
       "display_limits_db": [
-        -60,
-        20
+        -14.324811935424805,
+        11.184880256652832
       ],
       "rendered_title": "Case 1 - Link 3",
       "legend_labels": [
@@ -485,8 +487,9 @@
         "Ground truth"
       ],
       "ground_truth_doppler_source": "ture_dop/sur3/uav6_true_dop.mat",
-      "sha256": "564a6219740229b2a217c92c968a1254592964abf29002cfc43fef4bf3dd8b8f",
+      "sha256": "bd90f49ef449f625b0edc220d3129cf9bf19cf9aba012a66eed3aaa56891c0ee",
       "rtk_doppler_source": "ture_dop/sur3/uav6_true_dop.mat",
+      "display_scaling": "Per link: P95 minus 6 dB to P99.7 of the saved display map on the case interval; same rule as the animation. Values outside this color range saturate; the underlying map and ridge arrays are unchanged.",
       "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
     },
     {
@@ -505,8 +508,8 @@
         20
       ],
       "display_limits_db": [
-        -60,
-        20
+        -14.920597076416016,
+        9.547382354736328
       ],
       "rendered_title": "Case 2 - Link 1",
       "legend_labels": [
@@ -515,8 +518,9 @@
         "Ground truth"
       ],
       "ground_truth_doppler_source": "ture_dop/sur1/uav7_true_dop.mat",
-      "sha256": "83e81d256d9ed270556eff6a14bc0a0b5a6211ffccb6e57050102fab8c0ffa41",
+      "sha256": "fd2f2a081961c65cab9e346c05a60cd95a9dcd512d42d6c6d8e5390d2c2db8c4",
       "rtk_doppler_source": "ture_dop/sur1/uav7_true_dop.mat",
+      "display_scaling": "Per link: P95 minus 6 dB to P99.7 of the saved display map on the case interval; same rule as the animation. Values outside this color range saturate; the underlying map and ridge arrays are unchanged.",
       "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
     },
     {
@@ -535,8 +539,8 @@
         20
       ],
       "display_limits_db": [
-        -60,
-        20
+        -15.016722679138184,
+        11.199082374572754
       ],
       "rendered_title": "Case 2 - Link 2",
       "legend_labels": [
@@ -545,8 +549,9 @@
         "Ground truth"
       ],
       "ground_truth_doppler_source": "ture_dop/sur2/uav7_true_dop.mat",
-      "sha256": "284f15c216e330a96eb9dad3fb829666bfee408de82f69f3196f68e1afb4047a",
+      "sha256": "35dc08d5c98d08ecbd1e8c60d7443f8426be1fe57e4a30eb8d98f7558a195d68",
       "rtk_doppler_source": "ture_dop/sur2/uav7_true_dop.mat",
+      "display_scaling": "Per link: P95 minus 6 dB to P99.7 of the saved display map on the case interval; same rule as the animation. Values outside this color range saturate; the underlying map and ridge arrays are unchanged.",
       "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
     },
     {
@@ -565,8 +570,8 @@
         20
       ],
       "display_limits_db": [
-        -60,
-        20
+        -14.438005447387695,
+        10.588951110839844
       ],
       "rendered_title": "Case 2 - Link 3",
       "legend_labels": [
@@ -575,8 +580,9 @@
         "Ground truth"
       ],
       "ground_truth_doppler_source": "ture_dop/sur3/uav7_true_dop.mat",
-      "sha256": "85a7a41d03377637613d9d1c69d98995e100cf7dc699f4f81cab02eff0da6d4a",
+      "sha256": "90dd2e080dbcdab0fb71cdb5e21964e6c32b91a3e9bf4d3b9cc476f71101a3f4",
       "rtk_doppler_source": "ture_dop/sur3/uav7_true_dop.mat",
+      "display_scaling": "Per link: P95 minus 6 dB to P99.7 of the saved display map on the case interval; same rule as the animation. Values outside this color range saturate; the underlying map and ridge arrays are unchanged.",
       "note": "Existing display-enhanced map and existing DP/validity outputs, replotted without rerunning the solver."
     },
     {

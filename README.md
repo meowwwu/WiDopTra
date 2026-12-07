@@ -104,7 +104,7 @@ Coordinates and errors are in meters. Evaluation concerns the horizontal XY traj
 
 Raw Doppler plots show the input time-Doppler maps before ridge recovery, with an RTK-derived reference curve labeled **Ground truth**. Here, raw refers to the Doppler-processing input, not an unprocessed IQ waveform.
 
-Recovered plots show the enhanced display map with **DP ridge**, **Retained ridge**, and **Ground truth** overlays. Display enhancement is used for visualization; the overlaid curves are the corresponding estimates and reference.
+Recovered plots show the enhanced display map with **DP ridge**, **Retained ridge**, and **Ground truth** overlays. Display enhancement is used for visualization; the overlaid curves are the corresponding estimates and reference. The recovered plots use the same per-link color scaling as the animation: from the 95th percentile minus 6 dB to the 99.7th percentile of the saved display map. Values outside this range saturate in color; the map values and overlaid curves are unchanged.
 
 ### case1
 
